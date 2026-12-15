@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.72"
+        android:scaleY="0.72">
+        <!-- Dark rounded power card -->
+        <path
+            android:fillColor="#1E2534"
+            android:strokeColor="#2E374D"
+            android:strokeWidth="3.5"
+            android:pathData="M22,16h64c5.5,0 10,4.5 10,10v56c0,5.5 -4.5,10 -10,10H22c-5.5,0 -10,-4.5 -10,-10V26c0,-5.5 4.5,-10 10,-10z" />
+        <!-- Power ring arc -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#FF453A"
+            android:strokeWidth="7.5"
+            android:strokeLineCap="round"
+            android:pathData="M70,40 A24,24 0 1,1 38,40" />
+        <!-- Power vertical stem -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#F3F4F6"
+            android:strokeWidth="7.5"
+            android:strokeLineCap="round"
+            android:pathData="M54,26 L54,53" />
+    </group>
+</vector>
